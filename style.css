@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: #f7f8fa;
+  color: #1f2937;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.hero {
+  min-height: 620px;
+  background: linear-gradient(135deg, #111827, #243b53);
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.hero-content {
+  padding: 105px 0 120px;
+  max-width: 820px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 5.7rem);
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.hero h2 {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.hero-text {
+  max-width: 650px;
+  font-size: 1.1rem;
+  opacity: 0.92;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn.primary {
+  background: white;
+  color: #111827;
+}
+
+.btn.secondary {
+  border: 1px solid rgba(255,255,255,0.65);
+  color: white;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.alt {
+  background: #eef2f6;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.contact h2 {
+  font-size: 2.2rem;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.timeline {
+  display: grid;
+  gap: 22px;
+}
+
+.date {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.company {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.job ul {
+  padding-left: 20px;
+}
+
+.qualifications {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+}
+
+.contact-links a {
+  color: #1f4f82;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+footer {
+  background: #111827;
+  color: white;
+  padding: 24px 0;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .nav {
+    align-items: flex-start;
+    gap: 18px;
+    flex-direction: column;
+  }
+
+  .grid,
+  .qualifications {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    padding-top: 70px;
+  }
+}
